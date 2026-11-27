@@ -1,0 +1,19 @@
+Copyright (c) 2026 Edmilse Bandeira. Todos os direitos reservados.
+
+O código deste repositório é público apenas para que qualquer pessoa o possa
+ler e confirmar como o PDF Junto funciona, em particular que os ficheiros dos
+utilizadores nunca são enviados para nenhum servidor.
+
+É permitido:
+  - ler e estudar o código;
+  - executá-lo localmente para verificar o seu funcionamento.
+
+Não é permitido, sem autorização escrita do autor:
+  - copiar, alterar ou redistribuir o código, no todo ou em parte;
+  - publicar o código, ou uma versão derivada, num site, aplicação ou serviço;
+  - usar o nome, o logótipo ou o design do PDF Junto.
+
+As bibliotecas de terceiros carregadas pelo site (pdf-lib, PDF.js,
+Tesseract.js, JSZip, Lenis) mantêm as suas próprias licenças.
+
+Para pedidos de autorização: ola@pdfjunto.com

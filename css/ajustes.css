@@ -1,0 +1,27 @@
+/* Ajustes publicados à parte da folha principal */
+.chaveiro{--esc:1.16}
+.argola{top:14px;width:calc(372px * var(--esc));height:6px;margin-left:calc(-186px * var(--esc));border:0;border-radius:6px;background:#b9b8b2;box-shadow:inset 0 1px 1px rgba(255,255,255,.7),0 1px 2px rgba(0,0,0,.18)}
+body.escuro .argola{background:#45453f;box-shadow:inset 0 1px 1px rgba(255,255,255,.08)}
+.pend{top:18px;width:0}
+@media (max-width:640px){.chaveiro{--esc:.76}.pend .tile{--s:48px}}
+/* Confirma tu mesmo */
+.confirma{margin-top:clamp(70px,12vh,130px)}
+.verifs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px);margin-top:clamp(34px,5vh,56px)}
+.verif{background:var(--sup);border:1px solid var(--borda);border-radius:26px;padding:clamp(22px,2.4vw,32px);display:flex;flex-direction:column;align-items:flex-start;box-shadow:var(--sombra)}
+.verif-ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--sup2);color:var(--txt)}
+.verif-ic svg{width:22px;height:22px}
+.verif h3{font-size:22px;font-weight:500;letter-spacing:-.02em;margin:22px 0 6px;display:flex;gap:10px;align-items:baseline}
+.verif h3 small{font-family:var(--mono);font-size:12px;color:var(--sub2);font-weight:400}
+.verif p{margin:0;color:var(--sub);font-size:15.5px;line-height:1.55}
+.verif-l{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--borda);padding-bottom:2px}
+.verif-l:hover{border-color:var(--txt)}
+.verif-l .seta{display:inline-grid;width:16px;height:16px}
+.verif-l .seta svg{width:16px;height:16px}
+@media (max-width:900px){.verifs{grid-template-columns:1fr}}
+/* Assinatura do autor no fim da página inicial */
+.feito-por{display:inline-flex;align-items:center;gap:12px;margin-top:38px;padding:6px 16px 6px 6px;border:1px solid var(--borda);border-radius:99px;text-decoration:none;color:var(--sub);font-size:14.5px;background:var(--sup);transition:border-color .2s}
+.feito-por:hover{border-color:var(--sub2)}
+.feito-por img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+.feito-por b{color:var(--txt);font-weight:500}
+.feito-por .seta{display:inline-grid;width:15px;height:15px}.feito-por .seta svg{width:15px;height:15px}
+@media (max-width:640px){.feito-por{font-size:13.5px;white-space:nowrap}.feito-por .pais{display:none}}
