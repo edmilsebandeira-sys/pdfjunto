@@ -205,7 +205,7 @@ function construir(inicio) {
     h('div', { class: 'acoes-h', 'data-rev': '', style: { '--d': 2 } },
       h('button', { class: 'btn-p', 'data-ir': 'ferramentas' }, 'Escolher ferramenta', h('span', { class: 'seta' }, ic('seta')))),
     h('a', { class: 'feito-por', href: '/sobre.html', 'data-rev': '', style: { '--d': 3 } },
-      h('img', { src: '/edmilse.jpg', alt: '', width: 36, height: 36, loading: 'lazy' }),
+      h('img', { src: '/avatar.svg', alt: '', width: 36, height: 36, loading: 'lazy' }),
       h('span', null, 'Feito ', h('span', { class: 'pais' }, 'em Portugal '), 'por ', h('b', null, 'Edmilse Bandeira')), h('span', { class: 'seta' }, ic('seta'))));
 
   inicio.append(heroi, faixa, afirma, privacidade, passos, ferramentas, app, faq, final);

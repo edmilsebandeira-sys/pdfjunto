@@ -1,4 +1,4 @@
-const CACHE = 'pdfjunto-v7';
+const CACHE = 'pdfjunto-v8';
 const BASE = ['/', '/css/app.css', '/css/ajustes.css', '/js/core.js', '/js/organizar.js', '/js/editar.js', '/js/converter.js', '/js/ler.js', '/js/inicio.js', '/js/titulos.js', '/manifest.webmanifest', '/icon.svg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(BASE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
